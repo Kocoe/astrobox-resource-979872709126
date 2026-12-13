@@ -13,7 +13,7 @@
       "media/1000050796.jpg"
     ],
     "icon": "media/1000050797.webp",
-    "cover": "media/1000050789.jpg",
+    "cover": "media/1000050886.jpg",
     "author": [
       {
         "name": "bandbbs_1162091",
@@ -24,24 +24,24 @@
   "links": [],
   "downloads": {
     "xmb10": {
-      "version": "1.0.5",
-      "file_name": "downloads/随心超-手环10-3.1.33-v5-测试版.bin",
-      "versionCode": 65541
+      "version": "1.0.6",
+      "file_name": "downloads/随心超-手环10-3.1.33-v6-正式版.bin",
+      "versionCode": 65542
     },
     "xmb10nfc": {
-      "version": "1.0.5",
-      "file_name": "downloads/随心超-手环10-3.1.33-v5-测试版.bin",
-      "versionCode": 65541
+      "version": "1.0.6",
+      "file_name": "downloads/随心超-手环10-3.1.33-v6-正式版.bin",
+      "versionCode": 65542
     },
     "xmb11": {
-      "version": "1.0.5",
-      "file_name": "downloads/随心超-手环11-4.100.179-v5-测试版.bin",
-      "versionCode": 65541
+      "version": "1.0.6",
+      "file_name": "downloads/随心超-手环11-4.100.179-v6-正式版.bin",
+      "versionCode": 65542
     },
     "xmb11nfc": {
-      "version": "1.0.5",
-      "file_name": "downloads/随心超-手环11-4.100.179-v5-测试版.bin",
-      "versionCode": 65541
+      "version": "1.0.6",
+      "file_name": "downloads/随心超-手环11-4.100.179-v6-正式版.bin",
+      "versionCode": 65542
     },
     "xmb10p": {
       "version": "1.0.0",
@@ -49,9 +49,9 @@
       "versionCode": 65536
     },
     "xmb9p": {
-      "version": "1.0.1",
+      "version": "1.0.0",
       "file_name": "downloads/随心超-9Pro-3.1.190-v16-正式版.bin",
-      "versionCode": 65537
+      "versionCode": 65536
     }
   },
   "ext": {
