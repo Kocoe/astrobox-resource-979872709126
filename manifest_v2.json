@@ -3,7 +3,7 @@
     "id": "979872709126",
     "restype": "watchface",
     "name": "随心超频器",
-    "description": "利用系统能力，提高处理器和内存运行频率，获得更好的性能表现和更流畅的使用体验。可能会造成手环稳定性降低，且每个手环因为体质不同没有统一标准。请在设置中的自定义频率选项卡自行测试手环极限",
+    "description": "在12月18日的版本之后，9pro 10 10pro新增新超频逻辑，你可以注意到最高档位由320mhz提升到420mhz，但内存频率有所下降，因此保留了旧版开关，同时优化了息屏后重启的问题。本次更新不包含小米手环11，以下是原简介\n利用系统能力，提高处理器和内存运行频率，获得更好的性能表现和更流畅的使用体验。可能会造成手环稳定性降低，且每个手环因为体质不同没有统一标准。请在设置中的自定义频率选项卡自行测试手环极限",
     "preview": [
       "media/1000050791.jpg",
       "media/1000050792.jpg",
@@ -24,14 +24,14 @@
   "links": [],
   "downloads": {
     "xmb10": {
-      "version": "1.0.6",
-      "file_name": "downloads/随心超-手环10-3.1.33-v6-正式版.bin",
-      "versionCode": 65542
+      "version": "1.0.8",
+      "file_name": "downloads/随心超-手环10-3.1.33-v8-稳定版.bin",
+      "versionCode": 65544
     },
     "xmb10nfc": {
-      "version": "1.0.6",
-      "file_name": "downloads/随心超-手环10-3.1.33-v6-正式版.bin",
-      "versionCode": 65542
+      "version": "1.0.8",
+      "file_name": "downloads/随心超-手环10-3.1.33-v8-稳定版.bin",
+      "versionCode": 65544
     },
     "xmb11": {
       "version": "1.0.6",
@@ -44,14 +44,14 @@
       "versionCode": 65542
     },
     "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/随心超-10Pro-043-版本31.bin",
-      "versionCode": 65536
+      "version": "1.1.2",
+      "file_name": "downloads/随心超-10Pro-043-版本57-稳定版.bin",
+      "versionCode": 65794
     },
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/随心超-9Pro-3.1.190-v16-正式版.bin",
-      "versionCode": 65536
+      "version": "1.2.2",
+      "file_name": "downloads/随心超-9Pro-3.1.190-v18-稳定版.bin",
+      "versionCode": 66050
     }
   },
   "ext": {
